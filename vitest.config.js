@@ -5,6 +5,10 @@ export default defineConfig({
     // jsdom gives us localStorage, AbortSignal and a DOM for the store/api/render
     // tests. Individual pure modules (cluster) don't need it but it's harmless.
     environment: 'jsdom',
+    // Node >= 25 ships its own localStorage global, which shadows jsdom's under
+    // vitest 4 and is unusable without --localstorage-file. Turn it off so the
+    // tests get jsdom's implementation on every Node version.
+    execArgv: ['--no-experimental-webstorage'],
     // Only unit/integration specs. Playwright e2e lives under tests/e2e and is
     // run separately (npm run test:e2e) so browser tests never gate `npm test`.
     include: ['tests/unit/**/*.test.js'],
