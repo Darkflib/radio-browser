@@ -20,7 +20,7 @@
   },
   "devDependencies": {
     "@playwright/test": "^1.65.1",
-    "@vitest/coverage-v8": "^4.1.12",
+    "@vitest/coverage-v8": "^5.1.2",
     "jsdom": "^25.0.1",
     "vite": "^6.4.6",
     "vitest": "^4.1.12"
