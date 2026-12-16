@@ -19,7 +19,7 @@
     "world-atlas": "^2.0.2"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.66.0",
     "@vitest/coverage-v8": "^4.1.12",
     "jsdom": "^25.0.1",
     "vite": "^6.4.6",
